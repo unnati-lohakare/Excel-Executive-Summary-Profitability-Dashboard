@@ -100,7 +100,7 @@ These findings provide a foundation for evaluating sales performance, understand
 
 ![Dashboard](https://github.com/unnati-lohakare/Excel-Executive-Summary-Profitability-Dashboard/raw/main/images/dashboard.png)
 
-## Raw Data
+## 📂 Raw Data Preview
 
 ![Raw Data](https://github.com/unnati-lohakare/Excel-Executive-Summary-Profitability-Dashboard/raw/main/images/raw_data.png)
 
