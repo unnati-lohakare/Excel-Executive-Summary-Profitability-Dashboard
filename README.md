@@ -146,7 +146,7 @@ It enables stakeholders to:
 
 Unnati Lohakare
 
-Aspiring Data Analyst | Excel | SQL | Python | Power BI
+Data Analyst Fresher | Excel | SQL | Python | Power BI
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/unnati-lohakare)
 - **GitHub:** [View my projects](https://github.com/unnati-lohakare)
